@@ -211,6 +211,23 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
 .voice-card{padding:38px 30px 32px}
 .voice-card::before{content:"“";position:absolute;top:2px;left:20px;font-family:Georgia,serif;font-size:4.2rem;line-height:1;color:rgba(201,161,90,.55)}
 .voice-card p{margin-top:22px}
+
+.sub-title{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.5rem,3.4vw,2rem);margin:56px 0 6px;text-align:center}
+.sub-title .accent{color:var(--terra);background:linear-gradient(transparent 62%,rgba(233,180,106,.55) 62%)}
+.benefit{position:relative;overflow:hidden;border:none;border-radius:28px;padding:28px 30px;gap:18px;align-items:center;box-shadow:0 16px 34px rgba(120,72,50,.14)}
+.benefit::before{display:none}
+.benefit::after{content:"";position:absolute;right:-46px;top:-46px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.55)}
+.benefit:nth-child(1){background:linear-gradient(140deg,#fdeadd,#fbd9c4)}
+.benefit:nth-child(2){background:linear-gradient(140deg,#fbf3df,#f6e3b8)}
+.benefit:nth-child(3){background:linear-gradient(140deg,#eef3ea,#dbe7d3)}
+.benefit:nth-child(4){background:linear-gradient(140deg,#fbe9e2,#f6cfc0)}
+.benefit-icon{flex:none;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.9rem;background:rgba(255,255,255,.92);box-shadow:0 10px 22px rgba(120,72,50,.18);position:relative;z-index:1}
+.benefit>div{position:relative;z-index:1}
+.benefit b{font-size:1.22rem;margin-bottom:6px}
+.benefit span{font-size:1rem;color:#4c3a2f;line-height:1.85}
+.section-cta{background:linear-gradient(120deg,rgba(154,70,48,.94),rgba(201,106,74,.94)),url(assets/bg_wave.webp) center bottom/cover;border:none;padding:36px 40px;border-radius:32px;box-shadow:0 22px 44px rgba(154,70,48,.30)}
+.section-cta span{color:#fff;font-size:1.5rem;line-height:1.5}
+.section-cta .btn-line{box-shadow:0 14px 30px rgba(0,0,0,.25);font-size:1.08rem;padding:19px 40px}
 </style>
 </head>
 <body id="top">
@@ -270,12 +287,12 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
       <div class="stat-card"><div class="stat-num">約8割</div><p>自己流ケアに限界を感じた人のうち、専門的なケアを取り入れたいと答えた割合。</p></div>
     </div>
     <p class="fine">※花王「くらしの研究」、ユニ・チャーム×SIXPAD「エイジングケアに関する実態調査」（2026年、40〜59歳女性2,060名）、LOIVE「20〜50代女性のインナーケア実態調査」（2026年、552名）より。</p>
-    <h3 style="font-size:1.4rem;margin-top:52px">フェムケアを取り入れると、こんな毎日へ。</h3>
+    <h3 class="sub-title">フェムケアを取り入れると、<span class="accent">こんな毎日</span>へ。</h3>
     <div class="benefit-grid">
-      <div class="benefit"><div><b>外出や旅行を、思い切り楽しめる</b><span>トイレの心配で予定を制限しなくていい。推し活も、旅行も、スポーツも全力で。</span></div></div>
-      <div class="benefit"><div><b>服選びが自由になる</b><span>白や淡い色のパンツ、タイトなボトムスも諦めない。ヒップラインも整って、服がきれいに着こなせる。</span></div></div>
-      <div class="benefit"><div><b>姿勢とシルエットが変わる</b><span>見た目年齢を左右するのは、体重より姿勢や骨格ライン。骨盤底筋は、その土台です。</span></div></div>
-      <div class="benefit"><div><b>将来の自分への備えになる</b><span>骨盤底筋は、45〜55歳頃から衰えやすくなると言われています。気になり始めた今が、始めるタイミングです。</span></div></div>
+      <div class="benefit"><span class="benefit-icon">✈</span><div><b>外出や旅行を、思い切り楽しめる</b><span>トイレの心配で予定を制限しなくていい。推し活も、旅行も、スポーツも全力で。</span></div></div>
+      <div class="benefit"><span class="benefit-icon">👗</span><div><b>服選びが自由になる</b><span>白や淡い色のパンツ、タイトなボトムスも諦めない。ヒップラインも整って、服がきれいに着こなせる。</span></div></div>
+      <div class="benefit"><span class="benefit-icon">🌿</span><div><b>姿勢とシルエットが変わる</b><span>見た目年齢を左右するのは、体重より姿勢や骨格ライン。骨盤底筋は、その土台です。</span></div></div>
+      <div class="benefit"><span class="benefit-icon">🌸</span><div><b>将来の自分への備えになる</b><span>骨盤底筋は、45〜55歳頃から衰えやすくなると言われています。気になり始めた今が、始めるタイミングです。</span></div></div>
     </div>
     <p class="check-note" style="margin-top:40px">筋肉は、使わないと衰える一方。<b>早めに始めた人から</b>、差がつきます。</p>
     <div class="section-cta"><span>みんなが始める前に、まずは体験から。</span><a class="btn btn-line" href="https://page.line.me/vgp0404g" target="_blank" rel="noopener">LINEで初回体験を予約する</a></div>
