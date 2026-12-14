@@ -156,6 +156,57 @@ body{padding-bottom:72px}
 .reserve-big small{font-weight:400;font-size:.82rem;opacity:.92}
 @media(max-width:860px){.compare-grid,.flow,.reserve-big{grid-template-columns:1fr}}
 
+
+/* ===== design refresh: illustration backgrounds & richer cards ===== */
+body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url(assets/bg_pattern.webp) center top/1600px auto repeat-y #fffaf6}
+.section{position:relative}
+.lead{color:#46362c;font-size:1.08rem;line-height:2}
+.kicker{display:inline-flex;background:rgba(255,255,255,.92);border:1px solid rgba(201,161,90,.55);border-radius:999px;padding:6px 18px;box-shadow:0 4px 14px rgba(120,72,50,.10)}
+.kicker::after{display:none}
+.title{font-size:clamp(2rem,4.6vw,2.9rem);line-height:1.45;margin:18px 0 20px}
+.title .accent{color:var(--terra);background:linear-gradient(transparent 62%,rgba(233,180,106,.55) 62%);padding:0 2px}
+.hero{background:linear-gradient(rgba(255,250,246,.25),rgba(255,250,246,.45)),url(assets/bg_pattern.webp) center/cover no-repeat}
+.hero h1{font-size:clamp(2.5rem,5.6vw,3.9rem);line-height:1.4}
+.hero h1 .accent{color:var(--terra);background:linear-gradient(transparent 60%,rgba(233,180,106,.6) 60%)}
+.hero-photo{border-radius:999px 999px 40px 40px;border:6px solid rgba(255,255,255,.95);outline:2px solid rgba(201,161,90,.7);outline-offset:10px;box-shadow:0 30px 60px rgba(120,72,50,.28)}
+.hero-chip{background:linear-gradient(135deg,#fff,#fdf1e7);font-size:1.05rem;padding:12px 26px;box-shadow:0 10px 24px rgba(120,72,50,.16)}
+.point-row span{background:rgba(255,255,255,.94);border-color:rgba(201,161,90,.5);padding:9px 18px}
+.check-sec,.voice-sec{background:linear-gradient(rgba(255,255,255,.35),rgba(255,250,246,.55)),url(assets/bg_wave.webp) center bottom/cover no-repeat}
+.fem-sec,.reserve-sec{background:linear-gradient(rgba(255,250,246,.30),rgba(255,255,255,.50)),url(assets/bg_pattern.webp) center/cover no-repeat}
+.check-item{background:rgba(255,255,255,.96);border:1.5px solid rgba(201,161,90,.45);font-size:1.02rem;box-shadow:0 8px 20px rgba(120,72,50,.08)}
+.check-note{background:rgba(255,255,255,.92);border:1.5px dashed rgba(184,91,63,.55);border-radius:999px;padding:16px 28px;max-width:720px;margin-left:auto;margin-right:auto;box-shadow:0 10px 24px rgba(120,72,50,.10)}
+.stat-card{border:none;color:#fff;box-shadow:0 18px 36px rgba(120,72,50,.22)}
+.stat-card:nth-child(1){background:linear-gradient(150deg,#c96a4a,#9a4630)}
+.stat-card:nth-child(2){background:linear-gradient(150deg,#d9a45b,#b9822e)}
+.stat-card:nth-child(3){background:linear-gradient(150deg,#8aa583,#5f7d5a)}
+.stat-card .stat-num{color:#fff;font-size:2.2rem}
+.stat-card p{color:rgba(255,255,255,.95);font-size:.96rem}
+.benefit{background:rgba(255,255,255,.96);border:1.5px solid rgba(201,161,90,.45);box-shadow:0 8px 20px rgba(120,72,50,.08)}
+.benefit b{font-size:1.05rem;color:var(--terra-dark)}
+.charm-card{border:none;border-top:6px solid var(--gold);background:rgba(255,255,255,.97)}
+.charm-card:nth-child(1){border-top-color:#c96a4a;background:linear-gradient(180deg,#fff,#fdf1e7)}
+.charm-card:nth-child(2){border-top-color:#d9a45b;background:linear-gradient(180deg,#fff,#fbf3df)}
+.charm-card:nth-child(3){border-top-color:#8aa583;background:linear-gradient(180deg,#fff,#eef3ea)}
+.charm-card:nth-child(4){border-top-color:#b85b3f;background:linear-gradient(180deg,#fff,#fbe9e2)}
+.charm-num{font-size:2rem}
+.charm-card h3{font-size:1.42rem}
+.machine-photo,.split-photo{border:6px solid rgba(255,255,255,.95);outline:2px solid rgba(201,161,90,.65);outline-offset:8px}
+.compare-card{background:rgba(255,255,255,.97)}
+.compare-card.hot{background:linear-gradient(160deg,#fff,#fdeadd);box-shadow:0 20px 40px rgba(154,70,48,.20)}
+.flow-item{background:rgba(255,255,255,.97);border:1.5px solid rgba(201,161,90,.5)}
+.flow-item .t{display:inline-block;background:var(--terra);color:#fff;border-radius:999px;padding:3px 14px;margin-bottom:10px}
+.voice-card{background:rgba(255,255,255,.97);border:1.5px solid rgba(201,161,90,.45);position:relative}
+.voice-card p{font-size:1.02rem;color:#46362c}
+.price-card{background:rgba(255,255,255,.97);border:1.5px solid rgba(201,161,90,.5)}
+.price-card .price{color:var(--terra-dark);font-size:2.5rem}
+.price-card.featured .price{color:#fff}
+.price-card h3{font-size:1.3rem}
+.section-cta{background:linear-gradient(rgba(253,241,231,.88),rgba(251,231,216,.92)),url(assets/bg_wave.webp) center bottom/cover;border:1.5px solid rgba(201,161,90,.55);box-shadow:0 16px 34px rgba(120,72,50,.14)}
+.section-cta span{font-size:1.35rem}
+.step{background:rgba(255,255,255,.97);border:1.5px solid rgba(201,161,90,.5)}
+.shop-card{border:1.5px solid rgba(201,161,90,.55);box-shadow:0 20px 42px rgba(120,72,50,.16)}
+.faq-item{background:rgba(255,255,255,.97);border:1.5px solid rgba(201,161,90,.45)}
+.btn{font-size:1.02rem;padding:17px 36px}
 </style>
 </head>
 <body id="top">
@@ -311,7 +362,7 @@ body{padding-bottom:72px}
 <p class="kicker">Voice</p>
 <h2 class="title">通っている方の<span class="accent">お声。</span></h2>
 <div class="voice-grid">
-<div class="voice-card voice-photo"><img src="assets/bijiris_voice.webp" alt="ビジリス体験後「あっという間に終わりました！」の声"></div>
+<div class="voice-card voice-photo"><img src="assets/voice_illustration.webp" alt="ビジリス体験後「あっという間に終わりました！」の声（イラスト）"></div>
 <div class="voice-card">
 <p>「集中して通っていたら、階段がきつくなくなったんです。変化を感じています。」</p>
 <small>Y様（店舗ブログより）</small>
