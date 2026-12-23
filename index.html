@@ -237,6 +237,23 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
 .map-box p{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin:14px 8px 4px}
 .map-box a{font-weight:700;color:var(--terra-dark);text-decoration:none}
 .map-box span{color:#5f5046;font-size:.95rem}
+
+/* mobile illustration fixes 2026-12-17 */
+.step-illus{width:100%;height:170px;object-fit:cover;object-position:center 12%;border-radius:20px;border:1px solid rgba(184,91,63,.16);margin-bottom:18px;background:#fbf4ea}
+.faq-item{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:24px;align-items:center}
+.faq-illus{width:128px;height:104px;object-fit:cover;object-position:center;border-radius:18px;border:1px solid rgba(184,91,63,.16);background:#fbf4ea}
+.nav .btn{white-space:nowrap}
+@media(max-width:640px){
+ .nav-in{padding:12px 16px;gap:12px}
+ .logo{font-size:1rem}
+ .logo small{letter-spacing:.14em}
+ .nav .btn{padding:11px 18px;font-size:.86rem}
+ .step{padding:22px}
+ .step-illus{height:160px}
+ .faq-item{grid-template-columns:minmax(0,1fr) 92px;gap:16px;padding:22px}
+ .faq-illus{width:92px;height:88px;border-radius:16px}
+}
+
 </style>
 </head>
 <body id="top">
@@ -446,9 +463,9 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
 <h2 class="title">ご予約の<span class="accent">方法。</span></h2>
 <p class="lead">ビジリスを受けられるのは、トリプルサンショップ新宿店だけです。LINEまたはお電話でご予約ください。</p>
 <div class="step-grid">
-<div class="step"><div class="num">1</div><h3>LINE・電話で予約</h3><p>公式LINEのメッセージ、またはお電話で「ビジリスの初回体験」とお伝えください。</p></div>
-<div class="step"><div class="num">2</div><h3>当日、普段の服装で来店</h3><p>着替えは不要です。新宿西口駅D5出口から徒歩1分です。</p></div>
-<div class="step"><div class="num">3</div><h3>20分座るだけ</h3><p>チェアに座って、手は膝の上でゆったり過ごせます。スマホは施術中、触らずにお過ごしください。</p></div>
+<div class="step"><img class="step-illus" src="assets/flow_reserve.webp" alt="スマートフォンと電話で予約する水彩イラスト" loading="lazy"><div class="num">1</div><h3>LINE・電話で予約</h3><p>公式LINEのメッセージ、またはお電話で「ビジリスの初回体験」とお伝えください。</p></div>
+<div class="step"><img class="step-illus" src="assets/flow_visit.webp" alt="普段の服装で店舗へ向かう女性の水彩イラスト" loading="lazy"><div class="num">2</div><h3>当日、普段の服装で来店</h3><p>着替えは不要です。新宿西口駅D5出口から徒歩1分です。</p></div>
+<div class="step"><img class="step-illus" src="assets/flow_sit.webp" alt="椅子に座って手は膝の上に置く女性の水彩イラスト" loading="lazy"><div class="num">3</div><h3>20分座るだけ</h3><p>チェアに座って、手は膝の上でゆったり過ごせます。スマホは施術中、触らずにお過ごしください。</p></div>
 </div>
 <div class="shop-card">
 <div>
@@ -486,27 +503,27 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
 <div class="wrap">
 <p class="kicker">FAQ</p>
 <h2 class="title">よくある<span class="accent">質問。</span></h2>
-<div class="faq-item">
+<div class="faq-item"><div class="faq-copy">
 <h3>痛くないですか？</h3>
 <p>EMSの刺激はレベル調整ができます。筋肉が収縮する感覚がありますが、無理のない強さから始められますのでご安心ください。</p>
-</div>
-<div class="faq-item">
+</div><img class="faq-illus" src="assets/faq_level.webp" alt="強さを調整するつまみの水彩イラスト" loading="lazy"></div>
+<div class="faq-item"><div class="faq-copy">
 <h3>施術中にスマホは触れますか？</h3>
 <p>施術中はスマホに触らず、手は膝の上に置いてお過ごしください。20分間、ゆったり座っているだけで大丈夫です。</p>
-</div>
-<div class="faq-item">
+</div><img class="faq-illus" src="assets/faq_hands.webp" alt="膝の上に手を置く様子の水彩イラスト" loading="lazy"></div>
+<div class="faq-item"><div class="faq-copy">
 <h3>服装はどうすればいいですか？</h3>
 <p>普段の服装のままで大丈夫です。着替えは不要ですので、仕事帰りや買い物の合間にもお立ち寄りいただけます。</p>
-</div>
-<div class="faq-item">
+</div><img class="faq-illus" src="assets/faq_clothes.webp" alt="普段の服装の水彩イラスト" loading="lazy"></div>
+<div class="faq-item"><div class="faq-copy">
 <h3>どのくらいのペースで通うといいですか？</h3>
 <p>週1〜3回のペースで通う方が多くいらっしゃいます。集中的に鍛えたい方には、月最大10回までの鍛え放題コースがおすすめです。</p>
-</div>
-<div class="faq-item">
+</div><img class="faq-illus" src="assets/faq_calendar.webp" alt="カレンダーの水彩イラスト" loading="lazy"></div>
+<div class="faq-item"><div class="faq-copy">
 <h3>陶板浴と一緒に受けられますか？</h3>
 <p>はい、新宿店では陶板浴も受けられます。温まってから鍛える、鍛えてから温まるなど、予定に合わせて組み合わせていただけます。</p>
 <p style="margin-top:14px"><a class="toban-link" href="https://triplesun333.github.io/eporashe-tobanyoku/" target="_blank" rel="noopener">陶板浴についてはこちら →</a></p>
-</div>
+</div><img class="faq-illus" src="assets/faq_toban.webp" alt="陶板タイルと椅子の水彩イラスト" loading="lazy"></div>
 </div>
 </section>
 
