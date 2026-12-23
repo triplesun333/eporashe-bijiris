@@ -278,6 +278,16 @@ body{background:linear-gradient(rgba(255,250,246,.30),rgba(255,250,246,.45)),url
 .check-item{padding:14px 16px;font-size:.95rem;border-radius:16px;gap:10px;align-items:center;line-height:1.55}
 .check-item::before{width:22px;height:22px;font-size:.75rem;margin-top:0}
 @media(max-width:560px){.check-item{padding:12px 13px;font-size:.9rem}}
+
+.stat-grid{grid-template-columns:1fr!important;gap:0;background:rgba(255,255,255,.94);border:1px solid rgba(201,161,90,.55);border-radius:26px;overflow:hidden;box-shadow:0 18px 40px rgba(120,72,50,.14);margin:30px 0 8px}
+.stat-card{display:flex;align-items:center;gap:20px;background:#fff!important;color:#4c3a2f;text-align:left;padding:20px 26px;border-radius:0;box-shadow:none}
+.stat-card+.stat-card{border-top:1px dashed rgba(201,161,90,.6)}
+.stat-card .stat-num{flex:none;width:36%;font-size:1.45rem;line-height:1.35}
+.stat-card:nth-child(1) .stat-num{color:#b1553a}
+.stat-card:nth-child(2) .stat-num{color:#b9822e}
+.stat-card:nth-child(3) .stat-num{color:#5f7d5a}
+.stat-card p{margin:0;color:#5f5046;font-size:.92rem;line-height:1.7}
+@media(max-width:560px){.stat-card{gap:14px;padding:16px 18px}.stat-card .stat-num{width:40%;font-size:1.18rem}.stat-card p{font-size:.88rem}}
 </style>
 </head>
 <body id="top">
